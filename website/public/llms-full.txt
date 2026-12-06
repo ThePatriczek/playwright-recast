@@ -22,9 +22,9 @@ A huge thank you to [@Andy2003](https://github.com/Andy2003) for the outstanding
 
 Welcome to the **playwright-recast** documentation.
 
-## New in 0.23.0
+## New in 0.24.0
 
-Record popups and new tabs with [`recastPageVideos`](/docs/pipeline/pages), choose their layout with `pages()`, and show the current URL with [`urlBar()`](/docs/pipeline/url-bar) or [`showUrl()`](/docs/helpers/show-url). This release also fixes narration drift, screenshot artifacts and MCP timing. See the [release notes](https://github.com/ThePatriczek/playwright-recast/releases/tag/v0.23.0).
+Show the user's input on the video: a mouse indicator beside the cursor with `cursorOverlay({ mouseIndicator })`, and key presses as a keycap with [`keyOverlay()`](/docs/pipeline/key-overlay). Hold a zoom through the pause after its narration with `zoom(locator, level, { hold: true })`, and rewrite the shown URL with `urlBar({ rewrite })`. TTS now runs beside the other stages via `TtsProvider.prewarm()`. This release also fixes a drag's cursor, click-position markers, and Qwen and ffmpeg timing. See the [release notes](https://github.com/ThePatriczek/playwright-recast/releases/tag/v0.24.0).
 
 ## What is playwright-recast?
 

@@ -6,7 +6,7 @@ playwright-recast is a fluent pipeline library that turns Playwright trace files
 
 ## Releases
 
-- [0.23.0 release notes](https://github.com/ThePatriczek/playwright-recast/releases/tag/v0.23.0): Multi-page recordings, URL bars, narration and timing fixes
+- [0.24.0 release notes](https://github.com/ThePatriczek/playwright-recast/releases/tag/v0.24.0): Mouse and key input overlays, zoom hold, URL rewrites, TTS prewarm, cursor and timing fixes
 - [Changelog](https://github.com/ThePatriczek/playwright-recast/blob/main/CHANGELOG.md): Version history
 
 ## Docs

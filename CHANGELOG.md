@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.24.0 (2026-12-06)
 
 ### Features
 
@@ -21,6 +21,14 @@
 - **Qwen: the first lines are ready sooner** - texts are synthesized shortest first, so batches pad less, and the sidecar reports each WAV as it is written, so it converts to MP3 (and enters the cache) while the next batch generates.
 - **Director: retiming no longer hangs on ffmpeg 8** - a segment with audio padded the sped-up sound with `apad`, which with `atempo` deadlocks ffmpeg 8 when the output limit ends the video. It now pads with a finite silence input.
 - **Voice cut out for about a second when the click sounds ended** - the click track was padded with silence in a different format, which broke the file. The click track is now padded during the mix, so its format doesn't matter.
+
+### Validation
+
+- CI: **1116 passed | 11 skipped** across 127 test files. Includes new regression cases for the mouse indicator and key overlay, zoom hold, click-position markers, URL rewrites, the Qwen streaming cap and retry, and the click-track mix padding.
+
+### Acknowledgements
+
+- Thanks to [@Andy2003](https://github.com/Andy2003) for every feature and fix in this release: the input overlays, zoom hold, URL rewrites, the drag-cursor and click-position fixes, the Qwen and director timing fixes, and the click-track mix fix.
 
 ## 0.23.0 (2026-10-04)
 
