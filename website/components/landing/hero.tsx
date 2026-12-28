@@ -57,7 +57,7 @@ const codeLines: CodeLine[] = [
   [{ text: '  .parse()', color: M }],
   [{ text: '  .speedUp({ ', color: M }, { text: 'duringIdle: ', color: P }, { text: '3.0', color: N }, { text: ', ', color: T }, { text: 'duringUserAction: ', color: P }, { text: '1.0', color: N }, { text: ' })', color: T }],
   [{ text: '  .subtitlesFromSrt(', color: M }, { text: "'./narration.srt'", color: S }, { text: ')', color: T }],
-  [{ text: '  .voiceover(', color: M }, { text: 'ElevenLabsProvider({ ', color: T }, { text: 'voice: ', color: P }, { text: "'onwK4e9ZLuTAKqWW03F9'", color: S }, { text: ' }))', color: T }],
+  [{ text: '  .voiceover(', color: M }, { text: 'ElevenLabsProvider({ ', color: T }, { text: 'voice: ', color: P }, { text: "'fnYMz3F5gMEDGMWcH1ex'", color: S }, { text: ' }))', color: T }],
   [{ text: '  .render({ ', color: M }, { text: 'format: ', color: P }, { text: "'mp4'", color: S }, { text: ', ', color: T }, { text: 'resolution: ', color: P }, { text: "'1080p'", color: S }, { text: ' })', color: T }],
   [{ text: '  .toFile(', color: M }, { text: "'demo.mp4'", color: S }, { text: ')', color: T }],
 ]
@@ -70,7 +70,7 @@ await Recast
   .parse()
   .speedUp({ duringIdle: 3.0, duringUserAction: 1.0 })
   .subtitlesFromSrt('./narration.srt')
-  .voiceover(ElevenLabsProvider({ voice: 'onwK4e9ZLuTAKqWW03F9' }))
+  .voiceover(ElevenLabsProvider({ voice: 'fnYMz3F5gMEDGMWcH1ex' }))
   .render({ format: 'mp4', resolution: '1080p' })
   .toFile('demo.mp4')`
 

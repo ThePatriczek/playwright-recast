@@ -44,7 +44,7 @@ await Recast
   .parse()
   .speedUp({ duringIdle: 3.0, duringUserAction: 1.0 })
   .subtitlesFromSrt('./narration.srt')
-  .voiceover(ElevenLabsProvider({ voice: 'onwK4e9ZLuTAKqWW03F9' }), { normalize: true })
+  .voiceover(ElevenLabsProvider({ voice: 'fnYMz3F5gMEDGMWcH1ex' }), { normalize: true })
   .render({ format: 'mp4', resolution: '1080p' })
   .toFile('demo.mp4')
 ```
@@ -126,7 +126,7 @@ npx playwright-recast -i ./traces --srt narration.srt --burn-subs
 npx playwright-recast -i ./traces --srt narration.srt --provider openai --voice nova
 
 # With TTS voiceover (ElevenLabs)
-npx playwright-recast -i ./traces --srt narration.srt --provider elevenlabs --voice onwK4e9ZLuTAKqWW03F9
+npx playwright-recast -i ./traces --srt narration.srt --provider elevenlabs --voice fnYMz3F5gMEDGMWcH1ex
 ```
 
 ### Programmatic API
@@ -357,7 +357,7 @@ Requires `OPENAI_API_KEY` environment variable or `apiKey` option.
 import { ElevenLabsProvider } from 'playwright-recast/providers/elevenlabs'
 
 ElevenLabsProvider({
-  voice: 'onwK4e9ZLuTAKqWW03F9',  // Daniel
+  voice: 'fnYMz3F5gMEDGMWcH1ex',  // Finley
   model: 'eleven_multilingual_v2',
   languageCode: 'cs',              // Force Czech (ISO 639-1)
   voiceSettings: {
@@ -467,7 +467,7 @@ manage it yourself.
 TTS providers (especially ElevenLabs on `eleven_multilingual_v2` + non-English languages) can deliver segments at wildly different levels — one line at −16 LUFS, the next at −32 LUFS. Enable opt-in per-segment normalization to fix it:
 
 ```typescript
-.voiceover(ElevenLabsProvider({ voice: 'onwK4e9ZLuTAKqWW03F9' }), { normalize: true })
+.voiceover(ElevenLabsProvider({ voice: 'fnYMz3F5gMEDGMWcH1ex' }), { normalize: true })
 ```
 
 This runs each synthesized segment through two-pass EBU R128 `loudnorm` before concat. Defaults: `−16 LUFS` integrated, `−1 dBFS` true peak, `11 LU` range, linear mode (preserves dynamics). Override any of them:

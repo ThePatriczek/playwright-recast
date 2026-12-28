@@ -44,7 +44,7 @@ Requires `OPENAI_API_KEY` environment variable or `apiKey` option.
 import { ElevenLabsProvider } from 'playwright-recast/providers/elevenlabs'
 
 .voiceover(ElevenLabsProvider({
-  voice: 'onwK4e9ZLuTAKqWW03F9',   // Daniel
+  voice: 'fnYMz3F5gMEDGMWcH1ex',  // Finley
   model: 'eleven_multilingual_v2',
   languageCode: 'cs',                  // Force language (ISO 639-1)
 }))
@@ -96,7 +96,7 @@ Text processing cleans smart quotes, em dashes, and other typographic characters
 npx playwright-recast -i ./traces --srt narration.srt --provider openai --voice nova
 
 # ElevenLabs
-npx playwright-recast -i ./traces --srt narration.srt --provider elevenlabs --voice onwK4e9ZLuTAKqWW03F9
+npx playwright-recast -i ./traces --srt narration.srt --provider elevenlabs --voice fnYMz3F5gMEDGMWcH1ex
 
 # Amazon Polly
 npx playwright-recast -i ./traces --srt narration.srt --provider polly --voice Joanna

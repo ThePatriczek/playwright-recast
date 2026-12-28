@@ -118,7 +118,7 @@ OpenAIProvider({ voice: 'nova', speed: 1.2, instructions: 'Professional tone.' }
 **ElevenLabs** (requires `ELEVENLABS_API_KEY`):
 ```typescript
 import { ElevenLabsProvider } from 'playwright-recast/providers/elevenlabs'
-ElevenLabsProvider({ voice: 'onwK4e9ZLuTAKqWW03F9', model: 'eleven_multilingual_v2' })
+ElevenLabsProvider({ voice: 'fnYMz3F5gMEDGMWcH1ex', model: 'eleven_multilingual_v2' })
 ```
 
 **Qwen3-TTS** (local, CUDA GPU + Python sidecar):

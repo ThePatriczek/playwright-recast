@@ -28,7 +28,7 @@ export interface ElevenLabsProviderConfig {
   cacheDir?: string
 }
 
-const DEFAULT_VOICE = 'onwK4e9ZLuTAKqWW03F9' // Daniel
+const DEFAULT_VOICE = 'fnYMz3F5gMEDGMWcH1ex' // Finley (Voice Library, needs a paid ElevenLabs plan)
 const DEFAULT_MODEL = 'eleven_multilingual_v2'
 
 interface ElevenLabsStream {
