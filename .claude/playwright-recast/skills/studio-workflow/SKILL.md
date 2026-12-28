@@ -122,7 +122,7 @@ let pipeline = Recast.from('<input-dir>')
   .cursorOverlay()
   .clickEffect({ sound: true })
   .voiceover(ElevenLabsProvider({
-    modelId: 'eleven_multilingual_v2',
+    model: 'eleven_multilingual_v2',
     languageCode: '<detected-language>',
   }))
   .render({

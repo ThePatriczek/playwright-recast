@@ -61,8 +61,8 @@ Set the `ELEVENLABS_API_KEY` environment variable, then:
 import { ElevenLabsProvider } from 'playwright-recast/providers/elevenlabs'
 
 const provider = ElevenLabsProvider({
-  voiceId: 'onwK4e9ZLuTAKqWW03F9',  // Daniel
-  modelId: 'eleven_multilingual_v2',
+  voice: 'fnYMz3F5gMEDGMWcH1ex',  // Finley
+  model: 'eleven_multilingual_v2',
   languageCode: 'en',
 })
 ```
@@ -146,7 +146,7 @@ If you prefer the command line:
 npx playwright-recast -i ./traces --srt narration.srt --provider openai --voice nova
 
 # ElevenLabs
-npx playwright-recast -i ./traces --srt narration.srt --provider elevenlabs --voice onwK4e9ZLuTAKqWW03F9
+npx playwright-recast -i ./traces --srt narration.srt --provider elevenlabs --voice fnYMz3F5gMEDGMWcH1ex
 ```
 
 ## Next steps

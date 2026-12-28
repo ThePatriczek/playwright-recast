@@ -28,8 +28,8 @@ await Recast
   .parse()
   .subtitlesFromSrt('./narration.srt')
   .voiceover(ElevenLabsProvider({
-    voiceId: 'onwK4e9ZLuTAKqWW03F9',
-    modelId: 'eleven_multilingual_v2',
+    voice: 'fnYMz3F5gMEDGMWcH1ex',
+    model: 'eleven_multilingual_v2',
     languageCode: 'cs',
   }))
   .render({ format: 'mp4' })
@@ -40,18 +40,18 @@ await Recast
 
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
-| `voiceId` | `string` | `'onwK4e9ZLuTAKqWW03F9'` (Daniel) | ElevenLabs voice ID |
-| `modelId` | `string` | `'eleven_multilingual_v2'` | ElevenLabs model |
+| `voice` | `string` | `'fnYMz3F5gMEDGMWcH1ex'` (Finley) | ElevenLabs voice ID |
+| `model` | `string` | `'eleven_multilingual_v2'` | ElevenLabs model |
 | `languageCode` | `string` | `undefined` | Force language via ISO 639-1 code (e.g. `'cs'`, `'en'`, `'de'`) |
 | `apiKey` | `string` | `process.env.ELEVENLABS_API_KEY` | API key (overrides env variable) |
 
 ## Voice ID
 
-Each ElevenLabs voice has a unique ID. You can find voice IDs in the [ElevenLabs Voice Library](https://elevenlabs.io/voice-library). The default voice is Daniel (`onwK4e9ZLuTAKqWW03F9`).
+Each ElevenLabs voice has a unique ID. You can find voice IDs in the [ElevenLabs Voice Library](https://elevenlabs.io/voice-library). The default voice is Finley (`fnYMz3F5gMEDGMWcH1ex`). Finley is a Voice Library voice, so over the API it needs a paid ElevenLabs plan. On a free plan, set `voice` to a voice your account can use.
 
 ```typescript
 ElevenLabsProvider({
-  voiceId: 'onwK4e9ZLuTAKqWW03F9', // Daniel
+  voice: 'fnYMz3F5gMEDGMWcH1ex', // Finley
 })
 ```
 
@@ -71,8 +71,8 @@ Use ISO 639-1 codes:
 
 ```typescript
 ElevenLabsProvider({
-  voiceId: 'onwK4e9ZLuTAKqWW03F9',
-  modelId: 'eleven_multilingual_v2',
+  voice: 'fnYMz3F5gMEDGMWcH1ex',
+  model: 'eleven_multilingual_v2',
   languageCode: 'cs',
 })
 ```
@@ -80,8 +80,8 @@ ElevenLabsProvider({
 ## CLI usage
 
 ```bash
-npx playwright-recast -i ./traces --srt narration.srt --provider elevenlabs --voice onwK4e9ZLuTAKqWW03F9
-npx playwright-recast -i ./traces --srt narration.srt --provider elevenlabs --voice onwK4e9ZLuTAKqWW03F9 --model eleven_multilingual_v2
+npx playwright-recast -i ./traces --srt narration.srt --provider elevenlabs --voice fnYMz3F5gMEDGMWcH1ex
+npx playwright-recast -i ./traces --srt narration.srt --provider elevenlabs --voice fnYMz3F5gMEDGMWcH1ex --model eleven_multilingual_v2
 ```
 
 ## Environment variable
@@ -99,7 +99,7 @@ the entry.
 
 ```typescript
 ElevenLabsProvider({
-  voice: 'onwK4e9ZLuTAKqWW03F9',
+  voice: 'fnYMz3F5gMEDGMWcH1ex',
   model: 'eleven_multilingual_v2',
   languageCode: 'cs',
   cacheDir: './.recast-cache/elevenlabs',
