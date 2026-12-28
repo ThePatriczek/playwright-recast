@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.24.1 (2026-12-28)
+
+### Fixes
+
+- **ElevenLabs default voice** - `ElevenLabsProvider` without a `voice` now speaks as Finley (`fnYMz3F5gMEDGMWcH1ex`) instead of Daniel (`onwK4e9ZLuTAKqWW03F9`). Daniel is one of ElevenLabs' Default voices, which [expire on December 31, 2026](https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices); Finley is the replacement ElevenLabs suggests. A `voice` you set yourself is unchanged, but if it is one of the Default voices, replace it too.
+
+### Upgrade notes
+
+- If you rely on the default voice, the narration will sound different, and lines cached with `cacheDir` are synthesized again.
+- Finley is a Voice Library voice, which ElevenLabs offers over the API only on paid plans. On a free plan, set `voice` to one your account can use.
+
+### Documentation
+
+- The ElevenLabs examples and options table used `voiceId` and `modelId`, which the provider ignores, so a copied example spoke with the default voice. They now use `voice` and `model`, and `'daniel'`, which is not a voice ID, is replaced with a real one.
+
+### Validation
+
+- CI: **1116 passed | 11 skipped** across 127 test files. The new voice was not tested against the live ElevenLabs API.
+
+### Acknowledgements
+
+- Thanks to [@aivoicedb-dev](https://github.com/aivoicedb-dev) for the fix ([#67](https://github.com/ThePatriczek/playwright-recast/pull/67)).
+
 ## 0.24.0 (2026-12-06)
 
 ### Features
