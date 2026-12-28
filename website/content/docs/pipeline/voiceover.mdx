@@ -44,8 +44,8 @@ Requires `OPENAI_API_KEY` environment variable or `apiKey` option.
 import { ElevenLabsProvider } from 'playwright-recast/providers/elevenlabs'
 
 .voiceover(ElevenLabsProvider({
-  voiceId: 'onwK4e9ZLuTAKqWW03F9',   // Daniel
-  modelId: 'eleven_multilingual_v2',
+  voice: 'onwK4e9ZLuTAKqWW03F9',   // Daniel
+  model: 'eleven_multilingual_v2',
   languageCode: 'cs',                  // Force language (ISO 639-1)
 }))
 ```

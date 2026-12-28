@@ -44,7 +44,7 @@ await Recast
   .parse()
   .speedUp({ duringIdle: 3.0, duringUserAction: 1.0 })
   .subtitlesFromSrt('./narration.srt')
-  .voiceover(ElevenLabsProvider({ voice: 'daniel' }), { normalize: true })
+  .voiceover(ElevenLabsProvider({ voice: 'onwK4e9ZLuTAKqWW03F9' }), { normalize: true })
   .render({ format: 'mp4', resolution: '1080p' })
   .toFile('demo.mp4')
 ```
@@ -467,7 +467,7 @@ manage it yourself.
 TTS providers (especially ElevenLabs on `eleven_multilingual_v2` + non-English languages) can deliver segments at wildly different levels — one line at −16 LUFS, the next at −32 LUFS. Enable opt-in per-segment normalization to fix it:
 
 ```typescript
-.voiceover(ElevenLabsProvider({ voice: 'daniel' }), { normalize: true })
+.voiceover(ElevenLabsProvider({ voice: 'onwK4e9ZLuTAKqWW03F9' }), { normalize: true })
 ```
 
 This runs each synthesized segment through two-pass EBU R128 `loudnorm` before concat. Defaults: `−16 LUFS` integrated, `−1 dBFS` true peak, `11 LU` range, linear mode (preserves dynamics). Override any of them:

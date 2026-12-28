@@ -998,8 +998,8 @@ Requires `OPENAI_API_KEY` environment variable or `apiKey` option.
 import { ElevenLabsProvider } from 'playwright-recast/providers/elevenlabs'
 
 .voiceover(ElevenLabsProvider({
-  voiceId: 'onwK4e9ZLuTAKqWW03F9',   // Daniel
-  modelId: 'eleven_multilingual_v2',
+  voice: 'onwK4e9ZLuTAKqWW03F9',   // Daniel
+  model: 'eleven_multilingual_v2',
   languageCode: 'cs',                  // Force language (ISO 639-1)
 }))
 ```
@@ -2263,8 +2263,8 @@ await Recast
   .parse()
   .subtitlesFromSrt('./narration.srt')
   .voiceover(ElevenLabsProvider({
-    voiceId: 'onwK4e9ZLuTAKqWW03F9',
-    modelId: 'eleven_multilingual_v2',
+    voice: 'onwK4e9ZLuTAKqWW03F9',
+    model: 'eleven_multilingual_v2',
     languageCode: 'cs',
   }))
   .render({ format: 'mp4' })
@@ -2275,8 +2275,8 @@ await Recast
 
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
-| `voiceId` | `string` | `'onwK4e9ZLuTAKqWW03F9'` (Daniel) | ElevenLabs voice ID |
-| `modelId` | `string` | `'eleven_multilingual_v2'` | ElevenLabs model |
+| `voice` | `string` | `'onwK4e9ZLuTAKqWW03F9'` (Daniel) | ElevenLabs voice ID |
+| `model` | `string` | `'eleven_multilingual_v2'` | ElevenLabs model |
 | `languageCode` | `string` | `undefined` | Force language via ISO 639-1 code (e.g. `'cs'`, `'en'`, `'de'`) |
 | `apiKey` | `string` | `process.env.ELEVENLABS_API_KEY` | API key (overrides env variable) |
 
@@ -2286,7 +2286,7 @@ Each ElevenLabs voice has a unique ID. You can find voice IDs in the [ElevenLabs
 
 ```typescript
 ElevenLabsProvider({
-  voiceId: 'onwK4e9ZLuTAKqWW03F9', // Daniel
+  voice: 'onwK4e9ZLuTAKqWW03F9', // Daniel
 })
 ```
 
@@ -2306,8 +2306,8 @@ Use ISO 639-1 codes:
 
 ```typescript
 ElevenLabsProvider({
-  voiceId: 'onwK4e9ZLuTAKqWW03F9',
-  modelId: 'eleven_multilingual_v2',
+  voice: 'onwK4e9ZLuTAKqWW03F9',
+  model: 'eleven_multilingual_v2',
   languageCode: 'cs',
 })
 ```
@@ -4560,7 +4560,7 @@ await base
 await base
   .subtitlesFromSrt('./srt/de.srt')
   .voiceover(ElevenLabsProvider({
-    voiceId: 'onwK4e9ZLuTAKqWW03F9',
+    voice: 'onwK4e9ZLuTAKqWW03F9',
     languageCode: 'de',
   }))
   .render({ format: 'mp4', burnSubtitles: true })
@@ -4722,8 +4722,8 @@ Set the `ELEVENLABS_API_KEY` environment variable, then:
 import { ElevenLabsProvider } from 'playwright-recast/providers/elevenlabs'
 
 const provider = ElevenLabsProvider({
-  voiceId: 'onwK4e9ZLuTAKqWW03F9',  // Daniel
-  modelId: 'eleven_multilingual_v2',
+  voice: 'onwK4e9ZLuTAKqWW03F9',  // Daniel
+  model: 'eleven_multilingual_v2',
   languageCode: 'en',
 })
 ```

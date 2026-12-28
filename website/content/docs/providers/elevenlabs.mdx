@@ -28,8 +28,8 @@ await Recast
   .parse()
   .subtitlesFromSrt('./narration.srt')
   .voiceover(ElevenLabsProvider({
-    voiceId: 'onwK4e9ZLuTAKqWW03F9',
-    modelId: 'eleven_multilingual_v2',
+    voice: 'onwK4e9ZLuTAKqWW03F9',
+    model: 'eleven_multilingual_v2',
     languageCode: 'cs',
   }))
   .render({ format: 'mp4' })
@@ -40,8 +40,8 @@ await Recast
 
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
-| `voiceId` | `string` | `'onwK4e9ZLuTAKqWW03F9'` (Daniel) | ElevenLabs voice ID |
-| `modelId` | `string` | `'eleven_multilingual_v2'` | ElevenLabs model |
+| `voice` | `string` | `'onwK4e9ZLuTAKqWW03F9'` (Daniel) | ElevenLabs voice ID |
+| `model` | `string` | `'eleven_multilingual_v2'` | ElevenLabs model |
 | `languageCode` | `string` | `undefined` | Force language via ISO 639-1 code (e.g. `'cs'`, `'en'`, `'de'`) |
 | `apiKey` | `string` | `process.env.ELEVENLABS_API_KEY` | API key (overrides env variable) |
 
@@ -51,7 +51,7 @@ Each ElevenLabs voice has a unique ID. You can find voice IDs in the [ElevenLabs
 
 ```typescript
 ElevenLabsProvider({
-  voiceId: 'onwK4e9ZLuTAKqWW03F9', // Daniel
+  voice: 'onwK4e9ZLuTAKqWW03F9', // Daniel
 })
 ```
 
@@ -71,8 +71,8 @@ Use ISO 639-1 codes:
 
 ```typescript
 ElevenLabsProvider({
-  voiceId: 'onwK4e9ZLuTAKqWW03F9',
-  modelId: 'eleven_multilingual_v2',
+  voice: 'onwK4e9ZLuTAKqWW03F9',
+  model: 'eleven_multilingual_v2',
   languageCode: 'cs',
 })
 ```
